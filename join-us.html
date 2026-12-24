@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join Us | Nishchay Social Development Sansthan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">Nishchay<small>Social Development Sansthan</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+    <nav class="nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="vision-mission.html">Vision &amp; Mission</a>
+      <a href="our-work.html">Our Work</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="news.html">News &amp; Updates</a>
+      <a href="join-us.html">Join Us</a>
+      <a href="donate.html" class="nav-donate">Donate</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="container">
+    <h1>Join Us</h1>
+    <p>Become a volunteer or a member and be part of the change you wish to see.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid-3">
+    <div class="card"><div class="icon">&#9997;</div><h3>Volunteer</h3><p>Give your time and skills to our education, health, environment and community programmes.</p></div>
+    <div class="card orange"><div class="icon">&#127760;</div><h3>Member</h3><p>Join the sansthan as a member and participate in planning and running social initiatives.</p></div>
+    <div class="card"><div class="icon">&#129309;</div><h3>Partner</h3><p>Individuals and institutions can collaborate with us to expand our reach and impact.</p></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container split">
+    <div class="form-card">
+      <h3>Volunteer / Membership Form</h3>
+      <p class="muted" style="margin-bottom:1.4rem">Fill in your details and we will get back to you with the next steps.</p>
+      <form class="form-grid" action="#" method="post" onsubmit="event.preventDefault(); alert('Thank you for your interest! We will contact you soon.'); this.reset();">
+        <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" required placeholder="Your full name"></div>
+        <div class="field"><label for="phone">Mobile Number</label><input id="phone" name="phone" type="tel" required placeholder="+91-"></div>
+        <div class="field full"><label for="email">Email Address</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+        <div class="field full"><label for="interest">I would like to join as</label>
+          <select id="interest" name="interest">
+            <option>Volunteer</option>
+            <option>Member</option>
+            <option>Partner / Collaborator</option>
+          </select>
+        </div>
+        <div class="field full"><label for="area">Area of Interest</label>
+          <select id="area" name="area">
+            <option>Education &amp; Child Development</option>
+            <option>Women Empowerment</option>
+            <option>Health &amp; Hygiene</option>
+            <option>Social Welfare &amp; Humanitarian Support</option>
+            <option>Youth Development</option>
+            <option>Environment &amp; Community Awareness</option>
+          </select>
+        </div>
+        <div class="field full"><label for="msg">Message (optional)</label><textarea id="msg" name="msg" placeholder="Anything you would like us to know"></textarea></div>
+        <div class="field full"><button class="btn btn-green" type="submit">Submit Details</button></div>
+      </form>
+    </div>
+    <div>
+      <span class="tag">Why Join Us</span>
+      <h2>Serve. Learn. Grow.</h2>
+      <ul class="check-list">
+        <li>Work directly with communities that need support.</li>
+        <li>Contribute to education, healthcare and empowerment.</li>
+        <li>Collaborate with like-minded individuals and institutions.</li>
+        <li>Be part of long-term, sustainable development.</li>
+      </ul>
+      <p style="margin-top:1.6rem"><a class="btn btn-orange" href="donate.html">Donate Instead</a></p>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Nishchay Social Development Sansthan</h4>
+        <p>A non-profit social development organization committed to creating positive and sustainable change by empowering underprivileged communities through education, healthcare, women empowerment and community development.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="about.html">About Us</a>
+        <a href="vision-mission.html">Vision &amp; Mission</a>
+        <a href="our-work.html">Our Work</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html">News &amp; Updates</a>
+        <a href="join-us.html">Join Us</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <a href="tel:+910000000000">+91-00000-00000</a>
+        <a href="mailto:info@nishchaysansthan.org">info@nishchaysansthan.org</a>
+        <p>[Office address to be added]</p>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year"></span> Nishchay Social Development Sansthan. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
