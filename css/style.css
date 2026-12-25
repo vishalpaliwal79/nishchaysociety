@@ -175,10 +175,42 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--green);b
 .cta-band .btn{background:#fff;color:#0c5a38;box-shadow:0 10px 22px -10px rgba(61,42,0,.6)}
 .cta-band .btn:hover{background:var(--green-deep);color:#fff}
 
-/* Reveal-on-scroll */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
-.reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+/* Reveal-on-scroll — smooth, no layout jump */
+.reveal{
+  opacity:0;
+  transform:translateY(20px);
+  transition:opacity .55s ease,transform .55s ease;
+  will-change:opacity,transform;
+}
+.reveal.in{opacity:1;transform:translateY(0)}
+/* Never animate things already in view on page-load */
+.reveal.no-anim{opacity:1;transform:none;transition:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal,.reveal.in{opacity:1;transform:none;transition:none}
+}
+
+/* Real photo helpers */
+.img-cover{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+.img-frame{border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.img-frame img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* Photo strip on homepage */
+.photo-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.photo-strip .strip-item{border-radius:14px;overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow-sm)}
+.photo-strip .strip-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.photo-strip .strip-item:hover img{transform:scale(1.06)}
+
+/* Masonry fix — prevent layout thrashing */
+.photo-grid figure img{
+  display:block;
+  width:100%;
+  height:auto;
+  /* reserve space so columns don't jump during lazy load */
+  min-height:120px;
+  background:var(--cream);
+}
+
+@media(max-width:900px){.photo-strip{grid-template-columns:repeat(2,1fr)}}
 
 /* Responsive */
 @media (max-width:900px){
