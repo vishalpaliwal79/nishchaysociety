@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Media &amp; Impact | Nishchay Social Development Sansthan</title>
+<meta name="description" content="Photos, newspaper coverage and social media links of Nishchay Social Development Sansthan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* ── Media page extras ── */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;justify-content:center;margin-bottom:2.4rem}
+.filter-btn{padding:.5rem 1.3rem;border-radius:999px;border:2px solid var(--green);background:transparent;color:var(--green-dark);font:600 .88rem/1 "Poppins",sans-serif;cursor:pointer;transition:.2s}
+.filter-btn:hover,.filter-btn.active{background:var(--green);color:#fff}
+
+/* Masonry-style photo grid */
+.photo-grid{columns:3;gap:1.2rem}
+.photo-grid figure{break-inside:avoid;margin:0 0 1.2rem;border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm);cursor:pointer;transition:transform .25s,box-shadow .25s;position:relative}
+.photo-grid figure:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.photo-grid figure img{width:100%;display:block;transition:transform .4s}
+.photo-grid figure:hover img{transform:scale(1.05)}
+.photo-grid figcaption{padding:.6rem .8rem;font-size:.8rem;color:var(--grey);background:#fff;line-height:1.4}
+.photo-grid figure[data-cat]{display:block}
+.photo-grid figure.hidden{display:none}
+
+/* News clippings grid */
+.clipping-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.clipping-card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:var(--shadow-sm);transition:transform .25s,box-shadow .25s;cursor:pointer}
+.clipping-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.clipping-card img{width:100%;object-fit:cover;max-height:320px}
+.clipping-body{padding:1rem 1.1rem .9rem}
+.clipping-body .news-meta{font-size:.75rem;color:var(--gold-dark);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.clipping-body p{font-size:.88rem;color:var(--grey);margin-top:.35rem}
+
+/* Social links */
+.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.social-card{background:#fff;border-radius:18px;box-shadow:var(--shadow-sm);padding:1.8rem 1.4rem;text-align:center;text-decoration:none;color:var(--ink);transition:transform .25s,box-shadow .25s;border-top:4px solid var(--green)}
+.social-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);color:var(--ink)}
+.social-card.insta{border-top-color:#e1306c}
+.social-card.fb{border-top-color:#1877f2}
+.social-card.tw{border-top-color:#000}
+.social-card.email{border-top-color:var(--gold)}
+.s-icon{font-size:2.6rem;margin-bottom:.7rem;display:block}
+.s-name{font-weight:700;font-size:1rem;display:block;margin-bottom:.3rem}
+.s-handle{font-size:.82rem;color:var(--grey);word-break:break-all}
+
+/* Lightbox */
+#lb-overlay{display:none;position:fixed;inset:0;background:rgba(8,30,22,.92);z-index:200;align-items:center;justify-content:center;padding:1.5rem}
+#lb-overlay.open{display:flex}
+#lb-img{max-width:92vw;max-height:88vh;border-radius:12px;box-shadow:0 24px 60px rgba(0,0,0,.7)}
+#lb-close{position:fixed;top:1.1rem;right:1.4rem;background:rgba(255,255,255,.18);border:none;color:#fff;font-size:1.8rem;line-height:1;width:2.4rem;height:2.4rem;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+#lb-close:hover{background:rgba(255,255,255,.35)}
+
+@media(max-width:900px){
+  .photo-grid{columns:2}
+  .clipping-grid{grid-template-columns:1fr}
+  .social-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:500px){
+  .photo-grid{columns:1}
+  .social-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- Lightbox -->
+<div id="lb-overlay" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <button id="lb-close" aria-label="Close">&#x2715;</button>
+  <img id="lb-img" src="" alt="">
+</div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">N</span>
+      <span class="brand-name">Nishchay<small>Social Development Sansthan</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+    <nav class="nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="vision-mission.html">Vision &amp; Mission</a>
+      <a href="our-work.html">Our Work</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="news.html">News &amp; Updates</a>
+      <a href="media.html">Media &amp; Impact</a>
+      <a href="join-us.html">Join Us</a>
+      <a href="donate.html" class="nav-donate">Donate</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </div>
+</header>
+
+<!-- Banner -->
+<section class="page-banner">
+  <div class="container">
+    <h1>Media &amp; Impact</h1>
+    <p>Our work in photos, newspaper coverage and across social media — real moments of change from the ground.</p>
+  </div>
+</section>
+
+<!-- ── CONNECT WITH US ── -->
+<section class="section alt">
+  <div class="container">
+    <div class="center">
+      <span class="tag">Stay Connected</span>
+      <h2>Follow &amp; Connect With Us</h2>
+      <p class="lead">Follow our journey on social media or write to us directly.</p>
+    </div>
+    <div class="social-grid">
+      <a class="social-card insta" href="https://www.instagram.com/nishchaysocialdevelopment" target="_blank" rel="noopener">
+        <span class="s-icon">📸</span>
+        <span class="s-name">Instagram</span>
+        <span class="s-handle">@nishchaysocialdevelopment</span>
+      </a>
+      <a class="social-card fb" href="https://www.facebook.com/share/19KxqB82UL/" target="_blank" rel="noopener">
+        <span class="s-icon">👍</span>
+        <span class="s-name">Facebook</span>
+        <span class="s-handle">Nishchay Social Development</span>
+      </a>
+      <a class="social-card tw" href="https://x.com/nishchaysociety" target="_blank" rel="noopener">
+        <span class="s-icon">𝕏</span>
+        <span class="s-name">X (Twitter)</span>
+        <span class="s-handle">@nishchaysociety</span>
+      </a>
+      <a class="social-card email" href="mailto:nishchaysocialdevelopment@gmail.com">
+        <span class="s-icon">✉️</span>
+        <span class="s-name">Email Us</span>
+        <span class="s-handle">nishchaysocialdevelopment@gmail.com</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── ACTIVITY PHOTOS ── -->
+<section class="section">
+  <div class="container">
+    <div class="center">
+      <span class="tag">From the Ground</span>
+      <h2>Activity Photos</h2>
+      <p class="lead">Real moments from our health camps, education sessions, cloth &amp; blanket distribution and community work.</p>
+    </div>
+
+    <!-- Filter buttons -->
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="health">Health Camps</button>
+      <button class="filter-btn" data-filter="education">Education</button>
+      <button class="filter-btn" data-filter="welfare">Welfare &amp; Distribution</button>
+    </div>
+
+    <div class="photo-grid" id="photoGrid">
+
+      <!-- ── HEALTH CAMP PHOTOS ── -->
+      <figure data-cat="health">
+        <img src="images/activity/health-camp-1.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Free medical camp — doctor checking patients" loading="lazy">
+        <figcaption>Nisulk chikitsa shivir — Dr. Vijay Khilnani examining patients</figcaption>
+      </figure>
+      <figure data-cat="health">
+        <img src="images/activity/health-camp-2.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Health camp medicines" loading="lazy">
+        <figcaption>Free medicines distributed at the health camp</figcaption>
+      </figure>
+      <figure data-cat="health">
+        <img src="images/activity/health-camp-3.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Health camp — villagers" loading="lazy">
+        <figcaption>Community members at the free health camp</figcaption>
+      </figure>
+      <figure data-cat="health">
+        <img src="images/activity/health-camp-4.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Medical check-up at shivir" loading="lazy">
+        <figcaption>Medical check-up during the health camp</figcaption>
+      </figure>
+      <figure data-cat="health">
+        <img src="images/activity/health-camp-5.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Blood donation camp" loading="lazy">
+        <figcaption>Blood donation camp — Nathdwara</figcaption>
+      </figure>
+      <figure data-cat="health">
+        <img src="images/activity/health-camp-6.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Blood donation 33 units" loading="lazy">
+        <figcaption>33 volunteers donated blood at Govardhan Hospital</figcaption>
+      </figure>
+
+      <!-- ── EDUCATION PHOTOS ── -->
+      <figure data-cat="education">
+        <img src="images/activity/edu-1.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Children in classroom" loading="lazy">
+        <figcaption>Education session at a tribal school</figcaption>
+      </figure>
+      <figure data-cat="education">
+        <img src="images/activity/edu-2.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Computer class for tribal children" loading="lazy">
+        <figcaption>Basic computer training for tribal children</figcaption>
+      </figure>
+      <figure data-cat="education">
+        <img src="images/activity/edu-3.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Children watching screen" loading="lazy">
+        <figcaption>Children experience computer and digital learning for the first time</figcaption>
+      </figure>
+      <figure data-cat="education">
+        <img src="images/activity/edu-4.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Outdoor class" loading="lazy">
+        <figcaption>Children attending an outdoor learning session</figcaption>
+      </figure>
+      <figure data-cat="education">
+        <img src="images/activity/edu-5.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Children with raised hands" loading="lazy">
+        <figcaption>Engaged children at the tribal school session</figcaption>
+      </figure>
+      <figure data-cat="education">
+        <img src="images/activity/edu-6.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Group photo with children" loading="lazy">
+        <figcaption>Volunteers with children at Jhonk ka Bhilwada school</figcaption>
+      </figure>
+
+      <!-- ── WELFARE & DISTRIBUTION PHOTOS ── -->
+      <figure data-cat="welfare">
+        <img src="images/activity/welfare-1.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Cloth distribution to children" loading="lazy">
+        <figcaption>Clothing distributed to underprivileged children</figcaption>
+      </figure>
+      <figure data-cat="welfare">
+        <img src="images/activity/welfare-2.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Blanket distribution" loading="lazy">
+        <figcaption>Blankets distributed to needy families</figcaption>
+      </figure>
+      <figure data-cat="welfare">
+        <img src="images/activity/welfare-3.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Shoes distribution to school children" loading="lazy">
+        <figcaption>Shoes distributed to 70 school children</figcaption>
+      </figure>
+      <figure data-cat="welfare">
+        <img src="images/activity/welfare-4.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Diwali celebration with tribal families" loading="lazy">
+        <figcaption>Diwali celebrated with tribal families — sweets and clothes distributed</figcaption>
+      </figure>
+      <figure data-cat="welfare">
+        <img src="images/activity/welfare-5.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Meal shared with community" loading="lazy">
+        <figcaption>Community meal shared with villagers</figcaption>
+      </figure>
+      <figure data-cat="welfare">
+        <img src="images/activity/welfare-6.jpg"
+             onerror="this.closest('figure').style.display='none'"
+             alt="Children receiving hygiene kits" loading="lazy">
+        <figcaption>Children receiving hygiene and stationery kits</figcaption>
+      </figure>
+
+    </div>
+
+    <p class="center" style="margin-top:1.4rem;font-size:.9rem;color:var(--grey)">
+      ✦ To add your photos: save them in the <strong>images/activity/</strong> folder with the filename shown above each image.
+    </p>
+  </div>
+</section>
+
+<!-- ── NEWSPAPER COVERAGE ── -->
+<section class="section alt">
+  <div class="container">
+    <div class="center">
+      <span class="tag">In the News</span>
+      <h2>Newspaper Coverage</h2>
+      <p class="lead">Our work has been covered by Dainik Bhaskar, Rajasthan Patrika, Jagruk Times, Jayvardhan News and other leading publications.</p>
+    </div>
+    <div class="clipping-grid" id="clippingGrid">
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-1.jpg')">
+        <img src="images/news/clip-1.jpg" alt="Bhaskar — 70 patients treated, shoes distributed"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Bhaskar News · Rajsamand</div>
+          <p>चिकित्सा शिविर में 70 मरीजों का किया उपचार, 70 स्कूली बच्चों को जूते बांटे</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-2.jpg')">
+        <img src="images/news/clip-2.jpg" alt="Nishulk chikitsa shivir — 70 patients"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Rajsamand</div>
+          <p>निशुल्क चिकित्सा शिविर लगा, 70 मरीजों को जूते, कम्बल बांटे</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-3.jpg')">
+        <img src="images/news/clip-3.jpg" alt="Blood donation camp"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Nathdwara</div>
+          <p>रक्तदान शिविर आयोजित — नाथद्वारा में 33 यूनिट रक्तदान</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-4.jpg')">
+        <img src="images/news/clip-4.jpg" alt="Shiksha Sahayata Harsh Nidhi — Patrika"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Rajsamand Patrika</div>
+          <p>शिक्षा के लिए नई पहल — जरूरतमंद बच्चों को मिलेगा सहारा</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-5.jpg')">
+        <img src="images/news/clip-5.jpg" alt="Jayvardhan News — Education initiative"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Jayvardhan News</div>
+          <p>एक पहल शिक्षा के नाम — जरूरतमंद बच्चों को मिलेगा नया संबल</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-6.jpg')">
+        <img src="images/news/clip-6.jpg" alt="Dainik Bhaskar — Harsh Nidhi education fund"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Dainik Bhaskar · 06-08-2026</div>
+          <p>जरूरतमंद बच्चों के लिए शुरू होगी 'हर्ष निधि' — शिक्षा सहायता</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-7.jpg')">
+        <img src="images/news/clip-7.jpg" alt="Computer training for tribal children"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Rajsamand</div>
+          <p>आदिवासी बस्ती में बच्चों को दी कम्प्यूटर की बेसिक जानकारी</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-8.jpg')">
+        <img src="images/news/clip-8.jpg" alt="Chhappar se chhat tak shiksha ki lau"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Patrika Feature</div>
+          <p>छप्पर से छत तक शिक्षा की लौ — 2013 से शुरू हुई बस्ती की शिक्षा यात्रा</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-9.jpg')">
+        <img src="images/news/clip-9.jpg" alt="Diwali in Bhil Basti"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Rajsamand · Khbar Samrat</div>
+          <p>एक स्वर में बोले बच्चे 'हैप्पी दीपावली' — भील बस्ती में बांटी मिठाइयां, कपड़े, पटाखे</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-10.jpg')">
+        <img src="images/news/clip-10.jpg" alt="100 patients treated"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Quick News</div>
+          <p>शिविर में 100 से अधिक का उपचार</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-11.jpg')">
+        <img src="images/news/clip-11.jpg" alt="60 patients treated"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Jagruk Times</div>
+          <p>शिविर में 60 रोगियों का उपचार — Khamnor Bhil Basti</p>
+        </div>
+      </div>
+
+      <div class="clipping-card" onclick="openLB('images/news/clip-12.jpg')">
+        <img src="images/news/clip-12.jpg" alt="Hunar ke teen din workshop"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Khamnor</div>
+          <p>'हुनर की तीन दिन' कार्यशाला — 153 विद्यार्थियों ने लिया भाग</p>
+        </div>
+      </div>
+
+    </div>
+
+    <p class="center" style="margin-top:1.4rem;font-size:.9rem;color:var(--grey)">
+      ✦ To add newspaper images: save them in the <strong>images/news/</strong> folder as <strong>clip-1.jpg, clip-2.jpg …</strong> etc.
+    </p>
+  </div>
+</section>
+
+<!-- ── CAMPAIGN POSTERS ── -->
+<section class="section">
+  <div class="container">
+    <div class="center">
+      <span class="tag">Campaigns</span>
+      <h2>Our Campaign Posters</h2>
+      <p class="lead">Awareness and fundraising posters from our key initiatives.</p>
+    </div>
+    <div class="clipping-grid">
+      <div class="clipping-card" onclick="openLB('images/news/poster-1.jpg')">
+        <img src="images/news/poster-1.jpg" alt="Shiksha Sahayata Harsh Nidhi poster"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Campaign Poster</div>
+          <p>शिक्षा सहायता हर्ष निधि — जरूरतमंद बच्चों को नया संबल</p>
+        </div>
+      </div>
+      <div class="clipping-card" onclick="openLB('images/news/poster-2.jpg')">
+        <img src="images/news/poster-2.jpg" alt="Diwali clothes donation drive poster"
+             onerror="this.closest('.clipping-card').style.display='none'" loading="lazy">
+        <div class="clipping-body">
+          <div class="news-meta">Campaign Poster</div>
+          <p>इस दीपावली खुशियाँ बाँटें — पुराने कपड़े दान करें, मुस्कान बाँटें</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container">
+    <h2>Be a Part of This Story</h2>
+    <p>Volunteer, donate or spread the word — every action counts.</p>
+    <a class="btn" href="join-us.html">Join Us</a>
+    <a class="btn" href="donate.html" style="margin-left:.6rem">Donate Now</a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Nishchay Social Development Sansthan</h4>
+        <p>A non-profit social development organization committed to creating positive and sustainable change by empowering underprivileged communities through education, healthcare, women empowerment and community development.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="about.html">About Us</a>
+        <a href="vision-mission.html">Vision &amp; Mission</a>
+        <a href="our-work.html">Our Work</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html">News &amp; Updates</a>
+        <a href="media.html">Media &amp; Impact</a>
+        <a href="join-us.html">Join Us</a>
+        <a href="donate.html">Donate</a>
+        <a href="contact.html">Contact Us</a>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <a href="https://www.instagram.com/nishchaysocialdevelopment" target="_blank" rel="noopener">📸 Instagram</a>
+        <a href="https://www.facebook.com/share/19KxqB82UL/" target="_blank" rel="noopener">👍 Facebook</a>
+        <a href="https://x.com/nishchaysociety" target="_blank" rel="noopener">𝕏 Twitter / X</a>
+        <a href="mailto:nishchaysocialdevelopment@gmail.com">✉️ Email Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year"></span> Nishchay Social Development Sansthan. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+// Filter buttons
+document.querySelectorAll('.filter-btn').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    document.querySelectorAll('.filter-btn').forEach(function(b){b.classList.remove('active')});
+    btn.classList.add('active');
+    var cat = btn.dataset.filter;
+    document.querySelectorAll('#photoGrid figure').forEach(function(fig){
+      if(cat==='all' || fig.dataset.cat===cat){fig.classList.remove('hidden')}
+      else{fig.classList.add('hidden')}
+    });
+  });
+});
+
+// Lightbox
+function openLB(src){
+  var ov=document.getElementById('lb-overlay');
+  var img=document.getElementById('lb-img');
+  img.src=src; ov.classList.add('open');
+  document.body.style.overflow='hidden';
+}
+document.getElementById('lb-close').addEventListener('click',function(){
+  document.getElementById('lb-overlay').classList.remove('open');
+  document.body.style.overflow='';
+});
+document.getElementById('lb-overlay').addEventListener('click',function(e){
+  if(e.target===this){this.classList.remove('open');document.body.style.overflow='';}
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){document.getElementById('lb-overlay').classList.remove('open');document.body.style.overflow='';}
+});
+
+// Photo grid click to open lightbox
+document.querySelectorAll('#photoGrid figure').forEach(function(fig){
+  fig.addEventListener('click',function(){
+    var src=fig.querySelector('img').src; openLB(src);
+  });
+});
+</script>
+</body>
+</html>
