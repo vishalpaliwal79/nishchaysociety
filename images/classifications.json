@@ -1,0 +1,691 @@
+[
+  {
+    "file": "photo-1.jpeg",
+    "cat": "education",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "book",
+      "motorcycle",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-2.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-3.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "motorcycle",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-4.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-5.jpeg",
+    "cat": "education",
+    "caption": "Computer training session for tribal children",
+    "detected": [
+      "laptop",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-6.jpeg",
+    "cat": "welfare",
+    "caption": "Community outreach and awareness activity",
+    "detected": [
+      "cell phone",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-7.jpeg",
+    "cat": "education",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "laptop",
+      "mouse",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-8.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-9.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-10.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-11.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-12.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-13.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-14.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-15.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "motorcycle",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-16.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-17.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-18.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-19.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-20.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-21.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-22.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-23.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "chair",
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-24.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "chair",
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-25.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-26.jpeg",
+    "cat": "health",
+    "caption": "Health camp — medicines and treatment",
+    "detected": [
+      "bottle",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-27.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-28.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-29.jpeg",
+    "cat": "health",
+    "caption": "Medical camp or community meeting",
+    "detected": [
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-30.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-31.jpeg",
+    "cat": "health",
+    "caption": "Medical camp — doctor consulting patients",
+    "detected": [
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-32.jpeg",
+    "cat": "health",
+    "caption": "Medical camp — doctor consulting patients",
+    "detected": [
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-33.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-34.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-35.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-36.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "chair",
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-37.jpeg",
+    "cat": "health",
+    "caption": "Medical camp or community meeting",
+    "detected": [
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-38.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-39.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-40.jpeg",
+    "cat": "health",
+    "caption": "Health camp — medicines and treatment",
+    "detected": [
+      "bottle",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-41.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-42.jpeg",
+    "cat": "health",
+    "caption": "Medical camp or community meeting",
+    "detected": [
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-43.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-44.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-45.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person",
+      "remote"
+    ]
+  },
+  {
+    "file": "photo-46.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-47.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-48.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-49.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-50.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-51.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-52.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-53.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-54.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-55.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-56.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-57.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-58.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-59.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-60.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-61.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-62.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "chair",
+      "cup",
+      "dining table",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-63.jpeg",
+    "cat": "health",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "bottle",
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-64.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-65.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-66.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-67.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-68.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-69.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-70.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-71.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-72.jpeg",
+    "cat": "health",
+    "caption": "Medical camp or community meeting",
+    "detected": [
+      "chair",
+      "person"
+    ]
+  },
+  {
+    "file": "photo-73.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-74.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-75.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-76.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-77.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-78.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-79.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-80.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-81.jpeg",
+    "cat": "news",
+    "caption": "Newspaper coverage — Nishchay Social Development Sansthan",
+    "detected": []
+  },
+  {
+    "file": "photo-82.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-83.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-84.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  },
+  {
+    "file": "photo-85.jpeg",
+    "cat": "welfare",
+    "caption": "Community members at a Nishchay Society activity",
+    "detected": [
+      "person"
+    ]
+  }
+]
